@@ -1,1 +1,1 @@
-Welcome to the jhowdb wiki!
+# Hello dear user! You are on the wiki channel. See all possible wikis here :3
