@@ -1,1 +1,0 @@
-Jhowdb copyright - 2021
