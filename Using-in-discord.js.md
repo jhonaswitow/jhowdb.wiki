@@ -14,8 +14,8 @@ const jdb = new db("jhowdb.json")
 client.on("message", message => {
    let prefix = "!"
    if(message.content.startsWith(`${prefix}saldo`)) {
-   let value = jdb.get("guild/${message.guild.id}/user/${message.author.id}/money")
-   message.channel.send(`You have: ${value} of money!`)
+   let value = jdb.get("guild/${message.guild.id}/user/${message.author.id}")
+   message.channel.send(`You have: ${value.money} of money!`)
   }
 })
 ```
